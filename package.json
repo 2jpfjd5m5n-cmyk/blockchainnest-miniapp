@@ -1,0 +1,18 @@
+{
+  "name": "blockchainnest-miniapp",
+  "version": "2.0.0",
+  "description": "BlockchainNest Telegram Mini App - Complete System",
+  "scripts": {
+    "setup": "cd backend && npm install && node scripts/setup-db.js",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:bot": "cd bot && node bot.js",
+    "start:backend": "cd backend && npm start",
+    "deploy": "./deploy.sh"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/blockchainnest-miniapp"
+  },
+  "keywords": ["telegram", "mini-app", "crypto", "blockchain"],
+  "license": "MIT"
+}
